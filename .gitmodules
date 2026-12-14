@@ -10,3 +10,7 @@
 [submodule "projects/Datacord"]
 	path = projects/Datacord
 	url = https://github.com/Hoffee-Toffee/Datacord
+[submodule "projects/AutoAmb"]
+	path = projects/AutoAmb
+	url = https://github.com/Hoffee-Toffee/AutoAmb.git
+	branch = site
